@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Heartfelt Apology</title>
+    <style>
+        body {
+            background-color: #ffb6c1; /* Light pink */
+            font-family: Arial, sans-serif;
+            text-align: center;
+            color: #ff1493; /* Deep pink */
+            padding: 50px;
+            transition: all 0.5s ease; /* Smooth transitions */
+        }
+        h1 {
+            font-size: 3em; /* Bigger headings */
+        }
+        p {
+            font-size: 1.8em; /* Bigger paragraphs */
+            margin: 20px;
+        }
+        .hearts {
+            font-size: 3em; /* Bigger hearts */
+        }
+        button {
+            background-color: #ff69b4; /* Hot pink */
+            color: white;
+            border: none;
+            padding: 15px 30px; /* Slightly bigger button */
+            font-size: 1.2em;
+            cursor: pointer;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        button:hover {
+            background-color: #ff1493;
+        }
+        .section {
+            display: block;
+        }
+        .hidden {
+            display: none;
+        }
+        .final-message {
+            font-size: 2.5em; /* Bigger final sorry message */
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <!-- First Section -->
+    <div id="section1" class="section">
+        <div class="hearts">💖 💕 💖</div>
+        <h1>I'm So Sorry...</h1>
+        <p>Hey [Her Name], I know I've messed up, and I feel terrible about it. You mean the world to me, and I hate that I hurt you.</p>
+        <p>Let me make it right. Please forgive me?</p>
+        <div class="hearts">💕 ❤️ 💕</div>
+        <button onclick="showSection2()">Continue to My Heartfelt Plea</button>
+    </div>
+
+    <!-- Second Section (Initially Hidden) -->
+    <div id="section2" class="section hidden">
+        <div class="hearts">💖 💕 💖</div>
+        <h1>From the Bottom of My Heart</h1>
+        <p>I promise to do better and cherish you always. You're my everything.</p>
+        <div class="final-message">
+            Sorry ❤️
+        </div>
+        <div class="hearts">💕 ❤️ 💕</div>
+    </div>
+
+    <script>
+        function showSection2() {
+            document.getElementById('section1').classList.add('hidden');
+            document.getElementById('section2').classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
